@@ -1,5 +1,8 @@
 Welcome to the gridbug wiki!
 
+![image](https://user-images.githubusercontent.com/836718/193517354-b0fc7901-a1e1-4b23-be7f-5f2e468eb140.png)
+
+
 First Test of GridBug - Test Nodes
 
 <img width="709" alt="image" src="https://user-images.githubusercontent.com/836718/193499507-faad0b45-d41f-4a72-afbb-0d3ed5f240f0.png">
