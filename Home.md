@@ -2,4 +2,5 @@ Welcome to the gridbug wiki!
 
 First Test of GridBug
 
-<img width="741" alt="image" src="https://user-images.githubusercontent.com/836718/193484099-9d20c5a4-7778-44bb-8f92-e63514d72510.png">
+<img width="782" alt="image" src="https://user-images.githubusercontent.com/836718/193487956-204ecfae-f3c0-4cd1-a1b8-9e0e2d68287b.png">
+
